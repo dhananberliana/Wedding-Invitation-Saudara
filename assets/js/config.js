@@ -11,7 +11,7 @@ export const WEDDING_CONFIG = Object.freeze({
   },
 
   event: {
-    title: 'Upacara Pawiwahan Dhanan & Berliana',
+    title: 'Acara Memadik Dhanan & Berliana',
 
     date: 'Selasa, 8 Desember 2026',
     time: '08.00 - 13.00 WITA',
@@ -28,13 +28,13 @@ export const WEDDING_CONFIG = Object.freeze({
       'https://maps.app.goo.gl/hnmXFSc1iyGrRqjJ9',
 
     description:
-      'Dengan penuh sukacita, kami mengundang keluarga dan sahabat untuk hadir dan memberikan doa restu pada acara Upacara Pawiwahan Dhanan & Berliana.'
+      'Dengan penuh sukacita, kami mengundang keluarga dan sahabat untuk hadir dan memberikan doa restu pada acara Memadik Dhanan & Berliana.'
   },
 
   events: {
     reception: {
-      label: 'Upacara Pawiwahan',
-      title: 'Upacara Pawiwahan Dhanan & Berliana',
+      label: 'Acara Memadik',
+      title: 'Acara Memadik Dhanan & Berliana',
 
       displayDate: 'Selasa, 8 Desember 2026',
       displayTime: '08.00 - 13.00 WITA',
@@ -49,7 +49,7 @@ export const WEDDING_CONFIG = Object.freeze({
         'https://maps.app.goo.gl/hnmXFSc1iyGrRqjJ9',
 
       description:
-        'Dengan penuh sukacita, kami mengundang keluarga dan sahabat untuk hadir dan memberikan doa restu pada acara Upacara Pawiwahan Dhanan & Berliana.'
+        'Dengan penuh sukacita, kami mengundang keluarga dan sahabat untuk hadir dan memberikan doa restu pada acara Memadik Dhanan & Berliana.'
     }
   },
 
