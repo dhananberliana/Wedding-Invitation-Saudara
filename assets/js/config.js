@@ -14,13 +14,13 @@ export const WEDDING_CONFIG = Object.freeze({
     title: 'Acara Memadik Dhanan & Berliana',
 
     date: 'Selasa, 8 Desember 2026',
-    time: '08.00 - 13.00 WITA',
+    time: '14.00 - Selesai WITA',
     venueName: 'Rumah Banjar Dauh Peken, Penarungan',
 
-    displayDateTime: 'Selasa, 8 Desember 2026 • 08.00 - 13.00 WITA',
+    displayDateTime: 'Selasa, 8 Desember 2026 • 14.00 - Selesai WITA',
 
-    start: '2026-12-08T08:00:00+08:00',
-    end: '2026-12-08T13:00:00+08:00',
+    start: '2026-12-08T14:00:00+08:00',
+    end: '2026-12-08T15:00:00+08:00',
 
     venueAddress: 'Rumah Banjar Dauh Peken, Desa Adat Penarungan, Kecamatan Mengwi, Kab. Badung - Bali (Google Maps: G-BOY CELL)',
 
@@ -37,10 +37,10 @@ export const WEDDING_CONFIG = Object.freeze({
       title: 'Acara Memadik Dhanan & Berliana',
 
       displayDate: 'Selasa, 8 Desember 2026',
-      displayTime: '08.00 - 13.00 WITA',
+      displayTime: '14.00 - Selesai WITA',
 
-      start: '2026-12-08T08:00:00+08:00',
-      end: '2026-12-08T13:00:00+08:00',
+      start: '2026-12-08T14:00:00+08:00',
+      end: '2026-12-08T15:00:00+08:00',
 
       venueName: 'Rumah Banjar Dauh Peken, Penarungan',
       venueAddress: 'Rumah Banjar Dauh Peken, Desa Adat Penarungan, Kecamatan Mengwi, Kab. Badung - Bali (Google Maps: G-BOY CELL)',
